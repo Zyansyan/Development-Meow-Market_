@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="center">
+  <div class="card" style="width:420px">
+    <h1>Login</h1>
+    {% if error %}<div class="notice">{{error}}</div>{% endif %}
+    <form method="post" action="/login">
+      <label>Username</label>
+      <input class="input" name="username" required autocomplete="username">
+      <label class="mt-2">Password</label>
+      <input class="input" name="password" type="password" required autocomplete="current-password">
+      <button class="btn mt-2" type="submit">Masuk</button>
+    </form>
+  </div>
+</div>
+{% endblock %}

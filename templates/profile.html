@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Profil Pengguna</h1>
+<div class="card">
+  <p><b>Username:</b> {{user.username}}</p>
+  <p><b>Role:</b> {{user.role}}</p>
+</div>
+<div class="card mt-2">
+  <h3>Ganti Username</h3>
+  <form method="post" action="/profile">
+    <input type="hidden" name="action" value="update_username">
+    <label>Username baru</label>
+    <input class="input" name="new_username" placeholder="username baru">
+    <button class="btn mt-2" type="submit">Update</button>
+  </form>
+  <p class="small">* Endpoint profil menerima parameter <code>?id=</code>.</p>
+</div>
+{% endblock %}

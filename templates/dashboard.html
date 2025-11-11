@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Selamat datang, {{session['username']}}!</h1>
+<p>Berikut adalah daftar produk makanan kucing kami:</p>
+<div class="grid grid-3">
+  <div class="card"><h3>Meow Mix Supreme <span class="badge">Rp 7.99</span></h3><a class="btn mt-2" href="/cart">Tambah ke keranjang</a></div>
+  <div class="card"><h3>Tuna Delight Pâté <span class="badge">Rp 5.49</span></h3><a class="btn mt-2" href="/cart">Tambah ke keranjang</a></div>
+  <div class="card"><h3>Chicken & Salmon Duo <span class="badge">Rp 6.99</span></h3><a class="btn mt-2" href="/cart">Tambah ke keranjang</a></div>
+</div>
+{% endblock %}

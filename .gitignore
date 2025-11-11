@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.DS_Store
+.vscode/
+.idea/
+.env
+*.env
+meow.db

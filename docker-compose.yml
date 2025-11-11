@@ -1,0 +1,14 @@
+services:
+  meow:
+    build: .
+    container_name: meow-market
+    ports:
+      - "10010:5000"
+    environment:
+      SECRET_KEY: "change-me-super-secret"
+      FLAG: "${FLAG:?set at runtime}"
+      HOST: "0.0.0.0"
+      PORT: "5000"
+      BUYER_INIT_PASSWORD: "${BUYER_INIT_PASSWORD:-}"
+      ADMIN_INIT_PASSWORD: "${ADMIN_INIT_PASSWORD:-}"
+    restart: unless-stopped
